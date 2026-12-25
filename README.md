@@ -2,6 +2,9 @@
 
 Interactive Near-Earth Object (NEO) tracker powered by NASA's public **NeoWs (Near Earth Object Web Service)** REST API.
 
+- **Live Demo (Netlify):** https://nasa-asteroid-tracker-app.netlify.app
+- **Source Code (GitHub):** https://github.com/eshangodambe83-afk/nasa-asteroid-tracker
+
 ## Features
 - Pulls live 7-day asteroid close-approach data from NASA's NeoWs feed (`DEMO_KEY` by default, or your own `NASA_API_KEY`).
 - Automatically caches raw JSON snapshots locally in `data/neo_raw_latest.json` with offline fallback.
