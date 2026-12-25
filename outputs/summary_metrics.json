@@ -1,0 +1,34 @@
+{
+  "data_source": "cached_file",
+  "total_asteroids": 32,
+  "hazardous_count": 2,
+  "hazardous_ratio_pct": 6.2,
+  "date_range": {
+    "start": "2026-12-25",
+    "end": "2026-12-31"
+  },
+  "closest_approach": {
+    "name": "5693 (1993 EA)",
+    "date": "2026-12-30",
+    "miss_distance_km": 7939188.1,
+    "miss_distance_lunar": 20.64,
+    "is_potentially_hazardous": true
+  },
+  "largest_asteroid": {
+    "name": "5693 (1993 EA)",
+    "date": "2026-12-30",
+    "avg_diameter_m": 1894.71,
+    "max_diameter_m": 2618.42,
+    "is_potentially_hazardous": true
+  },
+  "fastest_asteroid": {
+    "name": "2018 YC2",
+    "date": "2026-12-28",
+    "relative_velocity_km_s": 41.51,
+    "relative_velocity_km_h": 149437.7,
+    "is_potentially_hazardous": false
+  },
+  "median_diameter_m": 89.7,
+  "median_miss_distance_lunar": 111.1,
+  "median_velocity_km_s": 10.78
+}
